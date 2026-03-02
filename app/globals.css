@@ -1,0 +1,55 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    background-color: #FAF6EE;
+    color: #1f2937;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4,
+  h5,
+  h6 {
+    font-family: var(--font-lora), Georgia, serif;
+  }
+}
+
+/* ── Goshala Detail Hero: Cinematic Fade-Up Animations ────────────────── */
+@keyframes heroFadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(22px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.hero-fade-up {
+  animation: heroFadeUp 0.9s ease-out forwards;
+}
+.hero-fade-up-1 {
+  opacity: 0;
+  animation: heroFadeUp 0.9s ease-out 0.18s forwards;
+}
+.hero-fade-up-2 {
+  opacity: 0;
+  animation: heroFadeUp 0.9s ease-out 0.36s forwards;
+}
+.hero-fade-up-3 {
+  opacity: 0;
+  animation: heroFadeUp 0.9s ease-out 0.54s forwards;
+}
+.hero-fade-up-4 {
+  opacity: 0;
+  animation: heroFadeUp 0.9s ease-out 0.78s forwards;
+}
